@@ -1,7 +1,6 @@
 ## dump
 
 ### cli
-* crypto
 * ci windows / osx
 * semver
 * sync
