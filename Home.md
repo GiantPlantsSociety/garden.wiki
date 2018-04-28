@@ -5,6 +5,7 @@
 * semver
 * sync
 * lock
+* files
 
 ### greenhouse
 * versions
