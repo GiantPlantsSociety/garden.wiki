@@ -6,6 +6,7 @@
 * sync
 * lock
 * files
+* remove
 
 ### greenhouse
 * versions
