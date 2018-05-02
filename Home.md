@@ -7,6 +7,7 @@
 * lock
 * files
 * remove
+* workspace
 
 ### greenhouse
 * versions
