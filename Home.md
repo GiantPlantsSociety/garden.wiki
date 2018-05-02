@@ -1,7 +1,7 @@
 ## dump
 
 ### cli
-* ci windows / osx
+* ci osx
 * semver
 * sync
 * lock
@@ -13,4 +13,4 @@
 ### landing
 * domain
 * vadim
-* static releases
+* distrib
