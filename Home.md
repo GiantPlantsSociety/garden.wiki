@@ -10,7 +10,9 @@
 * workspace
 
 ### greenhouse
+* repo
 * more pots
+* ci
 
 ### landing
 * domain
