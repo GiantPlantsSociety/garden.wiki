@@ -2,7 +2,6 @@
 
 ### cli
 * ci osx
-* semver
 * sync
 * lock
 * files
