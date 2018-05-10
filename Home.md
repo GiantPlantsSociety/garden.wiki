@@ -9,8 +9,7 @@
 * workspace
 
 ### greenhouse
-* repo
-* more pots
+* some pots
 * ci
 
 ### landing
