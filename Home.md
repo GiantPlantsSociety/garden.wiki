@@ -5,7 +5,6 @@
 * sync
 * lock
 * files
-* remove
 * path/url dep
 * workspace
 
