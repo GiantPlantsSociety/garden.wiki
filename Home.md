@@ -5,7 +5,6 @@
 * sync
 * lock
 * files
-* path/url dep
 * workspace
 
 ### greenhouse
