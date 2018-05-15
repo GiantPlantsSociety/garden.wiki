@@ -2,10 +2,9 @@
 
 ### cli
 * ci osx
+* init
 * sync
 * lock
-* files
-* workspace
 
 ### greenhouse
 * some pots
