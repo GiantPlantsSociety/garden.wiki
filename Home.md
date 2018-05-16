@@ -5,10 +5,10 @@
 * init
 * sync
 * lock
+* workspace oriented check & remove
 
 ### greenhouse
-* some pots
-* ci
+* some 100 pots
 
 ### landing
 * domain
