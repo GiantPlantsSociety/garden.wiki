@@ -3,8 +3,7 @@
 ### cli
 * ci osx
 * init
-* sync
-* lock
+* lock files
 * workspace oriented check & remove
 
 ### greenhouse
