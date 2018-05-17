@@ -2,7 +2,6 @@
 
 ### cli
 * ci osx
-* init
 * lock files
 * workspace oriented check & remove
 
@@ -12,4 +11,5 @@
 ### landing
 * domain
 * vadim
-* distrib
+* distrib static
+* distrib conda
