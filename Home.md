@@ -12,4 +12,3 @@
 * domain
 * vadim
 * distrib static
-* distrib conda
